@@ -1,0 +1,6 @@
+{
+  "name": "SecureDeploy AI",
+  "description": "One-Click Pre-Deployment Security & Misconfiguration Scanner for developers and DevSecOps teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
